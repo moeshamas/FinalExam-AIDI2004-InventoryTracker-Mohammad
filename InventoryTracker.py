@@ -1,4 +1,5 @@
 # Final Exam AIDI 2004 - Mohammad Shamas
+# updateStock implemented - Mohammad
 
 class InventoryTracker:
     def addItem(self, name, quantity):
